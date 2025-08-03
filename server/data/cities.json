@@ -1,0 +1,13 @@
+[
+    { "id": "0", "ville": "Karachi", "region": "Sindh" },
+    { "id": "1", "ville": "Lahore", "region": "Punjab" },
+    { "id": "2", "ville": "Faisalabad", "region": "Punjab" },
+    { "id": "3", "ville": "Rawalpindi", "region": "Punjab" },
+    { "id": "4", "ville": "Multan", "region": "Punjab" },
+    { "id": "5", "ville": "Gujranwala", "region": "Punjab" },
+    { "id": "6", "ville": "Peshawar", "region": "Khyber Pakhtunkhwa" },
+    { "id": "7", "ville": "Hyderabad", "region": "Sindh" },
+    { "id": "8", "ville": "Quetta", "region": "Balochistan" },
+    { "id": "9", "ville": "Islamabad", "region": "Islamabad Capital Territory" }
+  ]
+  
